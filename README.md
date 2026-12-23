@@ -1,1 +1,0 @@
-# Practical_Question_RU-26-00864
